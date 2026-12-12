@@ -1,0 +1,7 @@
+{
+  "name": "KawanKos - Asisten Gizi & P3K Anak Kos",
+  "description": "Asisten gizi harian, pengatur budget makan hemat, dan pertolongan pertama kesehatan mandiri yang ramah, etis, dan akurat untuk mahasiswa dan anak kos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
